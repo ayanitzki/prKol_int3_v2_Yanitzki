@@ -1,0 +1,16 @@
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\bin\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.exe
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\bin\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.deps.json
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\bin\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.runtimeconfig.json
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\bin\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.dll
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\bin\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.pdb
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.Form1.resources
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.csproj.GenerateResource.cache
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.AssemblyInfoInputs.cache
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.AssemblyInfo.cs
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.csproj.CoreCompileInputs.cache
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.dll
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\refint\prKol_ind3_v2_Yanitzki.dll
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.pdb
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\prKol_ind3_v2_Yanitzki.genruntimeconfig.cache
+C:\Users\shito\Desktop\prKol_int3_v2_Yanitzki-main\obj\Debug\net8.0-windows7.0\ref\prKol_ind3_v2_Yanitzki.dll
